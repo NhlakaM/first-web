@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+* {
+ box-sizing: border-box;
+ margin: 0; 
+ padding: 0;
+}
+body {
+  background-color: #f4f4f4;
+  font-family: "Oswald", sans-serif;
+}
+header {
+    color: black;
+    margin-top: -20px;
+    padding-bottom: 20px;
+    background-color: black;
+    
+}
+li {
+    list-style-type: none;
+    display: inline;
+    padding: 2rem;
+}
+a:link {
+    text-decoration: none;
+    color: green;
+}
+a:hover {
+    color: darkblue;
+}
+a {
+    color: green;
+
+}
+h1 {
+    margin: 15px;
+    color: rgb(67, 119, 119);
+}
+h2 {
+    color: darkblue;
+}
+.content {
+    margin-top: 25px;
+    padding: 1rem;
+    
+}
+p {
+    color: gray;
+    margin-top: 12px;
+    
+}
+img {
+    float: right;
+    margin-left: 20px;
+    margin-top: -120px;
+    animation-name: slideLeft;
+    animation-duration: 2s;
+}
+@keyframes slideLeft {
+    from{transform: translateX(100%);}
+}
+.btn {
+    border: none;
+    background-color: skyblue;
+    width: 95px;
+    height: 25px;
+    color: black;
+    border-radius: 5px;
+    font-size: medium;
+    margin: 20px 0 0 0;
+}
+
+
+/*plans*/
+.plans {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    background-color: rgba(190, 190, 190, 0.438);
+    border-radius: 5px;
+}
+.inv-1 {
+    margin-top: 20px;
+}
+.inv-2 {
+    margin-top: 20px;
+}
+.inv-3 {
+    margin-top: 20px;
+}
+.inv-4 {
+    margin-top: 20px;
+}
+    
+#invest {
+    color: black;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/*contact*/
+address {
+    margin: 20px;
+}
+.contact {
+    text-align: center;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    background-color: rgba(190, 190, 190, 0.438);
+    border-radius: 5px;
+}
+
+
