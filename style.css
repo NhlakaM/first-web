@@ -18,7 +18,7 @@ header {
 li {
     list-style-type: none;
     display: inline;
-    padding: 2rem;
+    padding: 1rem;
 }
 a:link {
     text-decoration: none;
